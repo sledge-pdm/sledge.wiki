@@ -16,7 +16,7 @@ Welcome to the sledge wiki!
 
 ### Windows
 * Editor
-* Settings
+* Settings / Config
 
 ### Tools
 
@@ -31,7 +31,7 @@ Welcome to the sledge wiki!
 * Layer
 * Base Layer
 * Image Pool
-* Effect
+* Effects
 
 ### I/O
 * Supported files and methods
@@ -39,3 +39,5 @@ Welcome to the sledge wiki!
 * Export
 * Clipboard
 
+### Others
+* Onscreen Control
