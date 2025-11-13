@@ -14,9 +14,9 @@ Welcome to the sledge wiki!
 
 ## Features
 
-### Windows
-* Editor
-* Settings / Config
+### Basics
+* What you can do
+* Settings
 
 ### Tools
 
