@@ -4,7 +4,7 @@ Welcome to the sledge wiki!
 
 ## Get Started
 
-* How to install
+* [How to install](https://github.com/sledge-pdm/sledge/wiki/How-to-install)
 <!-- 
 * Make new project
 * Open existing project
