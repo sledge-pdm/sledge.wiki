@@ -15,4 +15,5 @@ Determines threshold of Flood Fill.
 * if `dR`<=`threshold` and `dG`<=`threshold` and `dB`<=`threshold`, stop painting to target pixel.\
   otherwise, continue to paint.
 
-  <img width="184" height="176" alt="new project" src="https://github.com/user-attachments/assets/382297c9-0bf4-4010-9be8-99c71e71e907" />
+#### Demo
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/bf99d505-7419-4083-85f2-dba58b96bed1" />
