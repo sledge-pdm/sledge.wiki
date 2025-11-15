@@ -14,13 +14,9 @@ Welcome to the sledge wiki!
 
 ## Features
 
-### Basics
-* What you can do
-* Settings
-
 ### Tools
 
-* Pen
+* [Pen](https://github.com/sledge-pdm/sledge/wiki/Pen)
 * Eraser
 * Fill
 * Selection (Rect / Lasso / Auto)
