@@ -17,7 +17,7 @@ Welcome to the sledge wiki!
 ### Tools
 
 * [Pen](https://github.com/sledge-pdm/sledge/wiki/Pen)
-* Eraser
+* [Eraser](https://github.com/sledge-pdm/sledge/wiki/Eraser)
 * Fill
 * Selection (Rect / Lasso / Auto)
 * Move
