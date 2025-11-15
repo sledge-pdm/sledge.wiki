@@ -11,10 +11,10 @@ Pen is a tool that put pixels on current active layer.
 ### Size
 Determines size of shape.
 
-| shape | meaning |  |
-| - | - | - |
-| `square` | size*2 = the length of square sides. |  |
-| `circle` | size = the radius of circle. |  |
+| shape | meaning |
+| - | - |
+| `square` | size*2 = the length of square sides. |
+| `circle` | size = the radius of circle. |
 
 > When you once use pen for any layer, its size saved to history (up to 10 sizes.)
 
