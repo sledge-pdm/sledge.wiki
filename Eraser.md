@@ -25,4 +25,5 @@ Square shape.
 Circle Shape.
 
 > Currently there's no option to make eraser soft(semi-transparent).
+
 > Currently there's no option to something to do with pressure.
